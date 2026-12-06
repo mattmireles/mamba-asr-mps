@@ -424,18 +424,18 @@ Repo skills live in [.claude/skills/](.claude/skills). Invoke explicitly with
 ## Documentation
 
 Inline code documentation standards live in the `documentation` skill
-(`.claude/skills/documentation/`) and
+(`~/.claude/skills/documentation/`) and
 [README/Guides/content/code-documentation-guide.md](README/Guides/content/code-documentation-guide.md).
 
 Markdown authoring and cleanup live in the `markdown` skill
-(`.claude/skills/markdown/`) and
+(`~/.claude/skills/markdown/`) and
 [README/Guides/content/markdown-authoring-guide.md](README/Guides/content/markdown-authoring-guide.md).
 
 Notes go in [README/Notes/](README/Notes) and should usually be consolidated into
 an existing high-level notes document — for this repo that usually means
 appending to [README/training-notes.md](README/training-notes.md) or
 [README/coreml-telemetry-issues.md](README/coreml-telemetry-issues.md). Use the
-`write-notes` skill (`.claude/skills/write-notes/`) plus the
+`write-notes` skill (`~/.claude/skills/write-notes/`) plus the
 [Notes template](README/Templates/Notes-template.md).
 
 Plans go in [README/Plans/](README/Plans) (use the

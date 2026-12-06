@@ -274,4 +274,4 @@ Source: exports/CoreMLTraces/latency_sweep.md
   [scripts/summarize_latency_csv.py](../../../scripts/summarize_latency_csv.py)
 - `swift/MambaASRRunner/Sources/*/main.swift` — the compute-mode switch
 - Sibling skills: [`coreml-validate`](../coreml-validate/SKILL.md),
-  [`bakeoff`](../bakeoff/SKILL.md), [`debug`](../debug/SKILL.md)
+  [`bakeoff`](../bakeoff/SKILL.md), `debug` (`debug` skill)
